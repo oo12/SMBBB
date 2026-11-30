@@ -123,6 +123,7 @@ dept.ac
 webpicture.cc
 minero.cc
 worker.minero.cc
+limpiezasbr.cc
 au-davis.cc
 tiny.cc
 att.rtadz.cc
@@ -2204,6 +2205,7 @@ r.sib.wedoolink.com
 totalitarlink.com
 cle.soundestlink.com
 edf.soundestlink.com
+qqg.soundestlink.com
 kak.soundestlink.com
 qyk.soundestlink.com
 tep.soundestlink.com
